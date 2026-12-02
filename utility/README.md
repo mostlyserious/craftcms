@@ -76,7 +76,7 @@ An automated setup script that initializes a new Craft CMS project with all nece
 2. **DDEV Configuration**:
     - Configures DDEV project with directory-based naming
     - Starts the DDEV environment
-    - Updates Composer dependencies
+    - Installs the locked Composer dependencies
     - Runs `ddev pnpm install --frozen-lockfile` inside the DDEV web container
     - Uses DDEV/Corepack to pin the project pnpm version
 
