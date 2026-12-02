@@ -19,7 +19,7 @@ ddev dotenv set .env --primary-site-url="https://$(basename "$PWD").ddev.site"
 ddev dotenv set .env --imgix-url="https://$(basename "$PWD").imgix.net"
 ddev config --project-name="$(basename "$PWD")"
 ddev start
-ddev composer update
+ddev composer install
 ddev craft setup/keys
 ddev craft install/craft
 ddev pnpm install --frozen-lockfile
