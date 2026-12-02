@@ -836,16 +836,16 @@
         },
         {
             "name": "craftcms/ckeditor",
-            "version": "5.6.1",
+            "version": "5.10.0",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/ckeditor/zipball/a9bcc37d02b069d9ed9a08242f470588d58b1400",
-                "reference": "a9bcc37d02b069d9ed9a08242f470588d58b1400",
+                "url": "https://api.github.com/repos/craftcms/ckeditor/zipball/f52060aeb6e4c9e35532e50cb449c9bbc8a9a96b",
+                "reference": "f52060aeb6e4c9e35532e50cb449c9bbc8a9a96b",
                 "shasum": ""
             },
             "require": {
                 "craftcms/cms": "^5.10.0",
-                "craftcms/html-field": "^3.5.0",
+                "craftcms/html-field": "^3.6.0",
                 "embed/embed": "^4.4",
                 "nystudio107/craft-code-editor": ">=1.0.8 <=1.0.13 || ^1.0.16",
                 "php": "^8.2"
@@ -885,7 +885,8 @@
                 "docs": "https://github.com/craftcms/ckeditor/blob/5.x/README.md",
                 "rss": "https://github.com/craftcms/ckeditor/commits/5.x.atom"
             },
-            "time": "2026-05-13T22:11:11+00:00"
+            "time": "2026-11-24T19:00:25+00:00",
+            "published-time": "2026-11-24T19:01:17+00:00"
         },
         {
             "name": "craftcms/cms",
@@ -1095,11 +1096,11 @@
         },
         {
             "name": "craftcms/html-field",
-            "version": "3.5.1",
+            "version": "3.6.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/html-field/zipball/b4e1ae3f020d6081cfe3abf653f663da744c4cec",
-                "reference": "b4e1ae3f020d6081cfe3abf653f663da744c4cec",
+                "url": "https://api.github.com/repos/craftcms/html-field/zipball/3161a907af39565ac19396eff8ef4d1b69c710f9",
+                "reference": "3161a907af39565ac19396eff8ef4d1b69c710f9",
                 "shasum": ""
             },
             "require": {
@@ -1132,7 +1133,8 @@
                 "docs": "https://github.com/craftcms/html-field/blob/main/README.md",
                 "rss": "https://github.com/craftcms/html-field/commits/main.atom"
             },
-            "time": "2026-03-19T18:11:31+00:00"
+            "time": "2026-10-06T13:37:55+00:00",
+            "published-time": "2026-10-06T13:39:00+00:00"
         },
         {
             "name": "craftcms/plugin-installer",
@@ -1867,6 +1869,52 @@
             ],
             "time": "2026-10-01T06:59:29+00:00",
             "published-time": "2026-10-01T07:01:28+00:00"
+        },
+        {
+            "name": "dompdf/php-font-lib",
+            "version": "1.0.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/dompdf/php-font-lib.git",
+                "reference": "a6e9a688a2a80016ac080b97be73d3e10c444c9a"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/dompdf/php-font-lib/zipball/a6e9a688a2a80016ac080b97be73d3e10c444c9a",
+                "reference": "a6e9a688a2a80016ac080b97be73d3e10c444c9a",
+                "shasum": ""
+            },
+            "require": {
+                "ext-mbstring": "*",
+                "php": "^7.1 || ^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^7.5 || ^8 || ^9 || ^10 || ^11 || ^12"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "FontLib\\": "src/FontLib"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "LGPL-2.1-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "The FontLib Community",
+                    "homepage": "https://github.com/dompdf/php-font-lib/blob/master/AUTHORS.md"
+                }
+            ],
+            "description": "A library to read, parse, export and make subsets of different types of font files.",
+            "homepage": "https://github.com/dompdf/php-font-lib",
+            "support": {
+                "issues": "https://github.com/dompdf/php-font-lib/issues",
+                "source": "https://github.com/dompdf/php-font-lib/tree/1.0.2"
+            },
+            "time": "2026-01-20T14:10:26+00:00",
+            "published-time": "2026-01-20T14:14:50+00:00"
         },
         {
             "name": "egulias/email-validator",
@@ -5418,37 +5466,6 @@
                 "random"
             ],
             "time": "2020-10-15T08:29:30+00:00"
-        },
-        {
-            "name": "phenx/php-font-lib",
-            "version": "0.5.6",
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/dompdf/php-font-lib/zipball/a1681e9793040740a405ac5b189275059e2a9863",
-                "reference": "a1681e9793040740a405ac5b189275059e2a9863",
-                "shasum": ""
-            },
-            "require": {
-                "ext-mbstring": "*"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "FontLib\\": "src/FontLib"
-                }
-            },
-            "license": [
-                "LGPL-2.1-or-later"
-            ],
-            "authors": [
-                {
-                    "name": "Fabien Ménager",
-                    "email": "fabien.menager@gmail.com"
-                }
-            ],
-            "description": "A library to read, parse, export and make subsets of different types of font files.",
-            "homepage": "https://github.com/PhenX/php-font-lib",
-            "time": "2024-01-29T14:45:26+00:00"
         },
         {
             "name": "php-http/discovery",
@@ -11129,16 +11146,16 @@
         },
         {
             "name": "verbb/base",
-            "version": "3.0.12",
+            "version": "3.0.24",
             "source": {
                 "type": "git",
                 "url": "https://github.com/verbb/verbb-base.git",
-                "reference": "4982e6c7cbde5e19fe8798c6f815d414391373bd"
+                "reference": "4e55dd3ecb75660a7e8e972e3b70de534afe7fc0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/verbb/verbb-base/zipball/4982e6c7cbde5e19fe8798c6f815d414391373bd",
-                "reference": "4982e6c7cbde5e19fe8798c6f815d414391373bd",
+                "url": "https://api.github.com/repos/verbb/verbb-base/zipball/4e55dd3ecb75660a7e8e972e3b70de534afe7fc0",
+                "reference": "4e55dd3ecb75660a7e8e972e3b70de534afe7fc0",
                 "shasum": ""
             },
             "require": {
@@ -11175,7 +11192,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-05-26T22:32:36+00:00"
+            "time": "2026-11-28T23:19:01+00:00",
+            "published-time": "2026-11-28T23:19:06+00:00"
         },
         {
             "name": "verbb/expanded-singles",
@@ -11233,22 +11251,22 @@
         },
         {
             "name": "verbb/icon-picker",
-            "version": "3.0.12",
+            "version": "3.1.11",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/verbb/icon-picker/zipball/50dc8ad68eec9969a61005e54566a746afb29834",
-                "reference": "50dc8ad68eec9969a61005e54566a746afb29834",
+                "url": "https://api.github.com/repos/verbb/icon-picker/zipball/49b4d435eb6b168c02d146320f33df50bef597b1",
+                "reference": "49b4d435eb6b168c02d146320f33df50bef597b1",
                 "shasum": ""
             },
             "require": {
                 "cakephp/core": "^5.0.0",
                 "cakephp/utility": "^5.0.0",
                 "craftcms/cms": "^5.0.0",
+                "dompdf/php-font-lib": "^1.0",
                 "glenscott/url-normalizer": "^1.4",
                 "nystudio107/craft-plugin-vite": "^5.0.0",
-                "phenx/php-font-lib": "^0.5.0",
                 "php": "^8.2",
-                "verbb/base": "^3.0.0"
+                "verbb/base": "^3.0.20"
             },
             "type": "craft-plugin",
             "extra": {
@@ -11271,7 +11289,7 @@
                     "homepage": "https://verbb.io"
                 }
             ],
-            "description": "A slick field to pick icons from. Supports SVGs, Sprites, Webfonts, Font Awesome and more.",
+            "description": "A Craft CMS field for searching and selecting SVGs, sprites, webfonts and remote icon sets.",
             "keywords": [
                 "cms",
                 "craft",
@@ -11286,7 +11304,8 @@
                 "docs": "https://github.com/verbb/icon-picker",
                 "rss": "https://github.com/verbb/icon-picker/commits/v2.atom"
             },
-            "time": "2026-05-30T03:31:31+00:00"
+            "time": "2026-11-30T12:00:56+00:00",
+            "published-time": "2026-11-30T12:01:17+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
