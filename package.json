@@ -15,7 +15,7 @@
         "qs": "^6.15.1",
         "svelte": "^5.55.9",
         "tailwindcss": "^4.3.0",
-        "zod": "^4.4.3"
+        "zod": "^4.6.7"
     },
     "devDependencies": {
         "@sveltejs/vite-plugin-svelte": "^7.1.2",
