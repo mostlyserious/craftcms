@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "91f0d0e285f8fb443552446f5506a031",
+    "content-hash": "50ffeaf3b50725c26f7f9b612289af93",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -891,11 +891,11 @@
         },
         {
             "name": "craftcms/cms",
-            "version": "5.12.6",
+            "version": "5.12.8",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/craftcms/cms/zipball/3de805a03f01d7e1cec45f4a79bbca86d0e201e5",
-                "reference": "3de805a03f01d7e1cec45f4a79bbca86d0e201e5",
+                "url": "https://api.github.com/repos/craftcms/cms/zipball/c04c5e165b7cb993d232340833200824c566af6c",
+                "reference": "c04c5e165b7cb993d232340833200824c566af6c",
                 "shasum": ""
             },
             "require": {
@@ -930,7 +930,7 @@
                 "php": "^8.2",
                 "phpdocumentor/reflection-docblock": "^5.3",
                 "phpoffice/phpspreadsheet": "^5.3",
-                "pixelandtonic/graphql-php": "~14.11.10.1",
+                "pixelandtonic/graphql-php": "~14.11.10.4",
                 "pixelandtonic/imagine": "~1.5.2.1",
                 "pragmarx/google2fa": "^8.0",
                 "pragmarx/recovery": "^0.2.1",
@@ -943,21 +943,24 @@
                 "symfony/http-client": "^6.0.3|^7.0",
                 "symfony/property-access": "^7.0",
                 "symfony/property-info": "^7.0",
-                "symfony/serializer": "^6.4|^7.0",
+                "symfony/serializer": "^6.4.53|^7.0",
                 "symfony/var-dumper": "^5.0|^6.0|^7.0",
                 "symfony/yaml": "^5.2.3|^6.0|^7.0",
                 "theiconic/name-parser": "^1.2",
-                "twig/twig": "~3.31.1",
+                "twig/twig": "~3.32.1",
                 "voku/portable-ascii": "^2.0",
                 "web-auth/webauthn-lib": "~5.3.18",
-                "yiisoft/yii2": "~2.0.55.0",
+                "yiisoft/yii2": "~2.0.56.0",
                 "yiisoft/yii2-debug": "~2.1.28.0",
                 "yiisoft/yii2-queue": "~2.3.2",
                 "yiisoft/yii2-symfonymailer": "^4.0.0"
             },
             "conflict": {
+                "lcobucci/jwt": "<5.6.2",
                 "spomky-labs/cbor-php": "<3.4.3",
                 "spomky-labs/pki-framework": "<1.6.4",
+                "symfony/mailer": "<6.4.53",
+                "symfony/mime": "<6.4.53",
                 "web-auth/cose-lib": "<4.9.0"
             },
             "provide": {
@@ -1003,8 +1006,8 @@
                 "docs": "https://craftcms.com/docs/5.x/",
                 "rss": "https://github.com/craftcms/cms/releases.atom"
             },
-            "time": "2026-12-10T17:51:55+00:00",
-            "published-time": "2026-12-10T18:00:31+00:00"
+            "time": "2026-12-22T19:27:08+00:00",
+            "published-time": "2026-12-22T19:43:46+00:00"
         },
         {
             "name": "craftcms/element-api",
@@ -6115,16 +6118,16 @@
         },
         {
             "name": "pixelandtonic/graphql-php",
-            "version": "v14.11.10.1",
+            "version": "v14.11.10.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/pixelandtonic/graphql-php.git",
-                "reference": "fdb4a288878fc9ee449245e17209d676fc7c57fd"
+                "reference": "136896ea2d5cffeece788ab36c5fe274e619e72b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/pixelandtonic/graphql-php/zipball/fdb4a288878fc9ee449245e17209d676fc7c57fd",
-                "reference": "fdb4a288878fc9ee449245e17209d676fc7c57fd",
+                "url": "https://api.github.com/repos/pixelandtonic/graphql-php/zipball/136896ea2d5cffeece788ab36c5fe274e619e72b",
+                "reference": "136896ea2d5cffeece788ab36c5fe274e619e72b",
                 "shasum": ""
             },
             "require": {
@@ -6143,8 +6146,7 @@
                 "phpstan/phpstan-strict-rules": "0.12.9",
                 "phpunit/phpunit": "^7.2 || ^8.5",
                 "psr/http-message": "^1.0",
-                "react/promise": "2.*",
-                "simpod/php-coveralls-mirror": "^3.0"
+                "react/promise": "2.*"
             },
             "suggest": {
                 "psr/http-message": "To use standard GraphQL server",
@@ -6167,7 +6169,7 @@
                 "graphql"
             ],
             "support": {
-                "source": "https://github.com/pixelandtonic/graphql-php/tree/v14.11.10.1"
+                "source": "https://github.com/pixelandtonic/graphql-php/tree/v14.11.10.4"
             },
             "funding": [
                 {
@@ -6175,8 +6177,8 @@
                     "type": "open_collective"
                 }
             ],
-            "time": "2026-04-14T15:27:52+00:00",
-            "published-time": "2026-04-14T15:34:38+00:00"
+            "time": "2026-12-17T14:13:46+00:00",
+            "published-time": "2026-12-17T14:13:52+00:00"
         },
         {
             "name": "pixelandtonic/imagine",
@@ -11170,16 +11172,16 @@
         },
         {
             "name": "twig/twig",
-            "version": "v3.31.1",
+            "version": "v3.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132"
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8e37d923b298a6a82023b741ec49db46bf443689",
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689",
                 "shasum": ""
             },
             "require": {
@@ -11234,7 +11236,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.31.1"
+                "source": "https://github.com/twigphp/Twig/tree/v3.32.1"
             },
             "funding": [
                 {
@@ -11246,8 +11248,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T12:48:40+00:00",
-            "published-time": "2026-11-24T12:48:53+00:00"
+            "time": "2026-12-21T07:59:46+00:00",
+            "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
             "name": "verbb/base",
@@ -11939,16 +11941,16 @@
         },
         {
             "name": "yiisoft/yii2",
-            "version": "2.0.55",
+            "version": "2.0.56",
             "source": {
                 "type": "git",
                 "url": "https://github.com/yiisoft/yii2-framework.git",
-                "reference": "b900eecdb225041a4c4e0f5e0e5336f606a23bdb"
+                "reference": "be7a5f214cd932e5fb6269f745dd38459c6e9665"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/yiisoft/yii2-framework/zipball/b900eecdb225041a4c4e0f5e0e5336f606a23bdb",
-                "reference": "b900eecdb225041a4c4e0f5e0e5336f606a23bdb",
+                "url": "https://api.github.com/repos/yiisoft/yii2-framework/zipball/be7a5f214cd932e5fb6269f745dd38459c6e9665",
+                "reference": "be7a5f214cd932e5fb6269f745dd38459c6e9665",
                 "shasum": ""
             },
             "require": {
@@ -12056,8 +12058,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-05-09T14:50:57+00:00",
-            "published-time": "2026-05-09T15:00:45+00:00"
+            "time": "2026-12-18T20:31:39+00:00",
+            "published-time": "2026-12-18T20:56:16+00:00"
         },
         {
             "name": "yiisoft/yii2-composer",
